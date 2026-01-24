@@ -18,3 +18,5 @@ Future Enhancements:
 - Java Backend (Spring Boot)
 - Database Integration
 - Login & Authentication
+
+<img width="1901" height="899" alt="Screenshot 2026-01-24 183453" src="https://github.com/user-attachments/assets/adeb56ff-555c-4980-894e-1cbb30cf2541" />
